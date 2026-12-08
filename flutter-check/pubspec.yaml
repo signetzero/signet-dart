@@ -1,0 +1,23 @@
+# The Dart SDK inside a real Flutter app on an Android emulator: run by
+# .github/workflows/flutter-android.yml, which unzips the SDK as the console hands it out
+# next to this folder and generates the android/ folder with flutter create.
+name: signet_check
+description: Runs the Signet Dart SDK inside a Flutter app on an Android emulator.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ">=9.2.0 <11.0.0"
+  signet_license:
+    path: ../signet_license
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter

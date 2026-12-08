@@ -1,0 +1,4 @@
+# flutter-check is its own Flutter app (flutter-android.yml analyzes it with Flutter).
+analyzer:
+  exclude:
+    - flutter-check/**

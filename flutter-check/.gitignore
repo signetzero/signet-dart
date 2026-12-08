@@ -1,0 +1,12 @@
+# Generated in CI (flutter create, flutter pub get)
+android/
+ios/
+test/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+pubspec.lock
+README.md
+*.iml
