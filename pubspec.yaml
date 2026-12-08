@@ -1,6 +1,6 @@
 name: signet_license
 description: "License checks and updates for Flutter and Dart apps sold through Signet: activate, verify offline, re-check, deactivate, update."
-version: 1.0.1
+version: 1.0.2
 homepage: https://signetzero.com/
 documentation: https://signetzero.com/docs/sdks/dart-sdk/
 repository: https://github.com/signetzero/signet-dart

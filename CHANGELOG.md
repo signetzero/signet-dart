@@ -1,3 +1,7 @@
+## 1.0.2
+
+- README: links Signet to signetzero.com.
+
 ## 1.0.1
 
 - Published on pub.dev; install with `flutter pub add signet_license` or `dart pub add signet_license`.
