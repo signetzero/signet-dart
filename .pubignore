@@ -1,0 +1,7 @@
+# Replaces .gitignore for dart pub publish, so it repeats its lines.
+.dart_tool/
+pubspec.lock
+build/
+# Not part of the package: a Flutter test app and the fixture generator.
+flutter-check/
+tool/

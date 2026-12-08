@@ -559,7 +559,7 @@ class LicenseClient {
     if (product.isEmpty) throw ArgumentError('The product ID is empty');
   }
 
-  static const version = '1.0.0';
+  static const version = '1.0.1';
   static const _day = 86400, _retry = 6 * 3600; // a failed re-check is retried after 6 hours
 
   final String product;

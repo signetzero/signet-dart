@@ -15,15 +15,19 @@ Dart 3.4 or newer (Flutter 3.22 or newer).
 
 ## Install
 
-Add it as a git dependency:
+From [pub.dev](https://pub.dev/packages/signet_license), in a Flutter app:
 
-```yaml
-dependencies:
-  signet_license:
-    git:
-      url: https://github.com/signetzero/signet-dart
-      ref: v1.0.0
+```sh
+flutter pub add signet_license
 ```
+
+Or in a Dart command-line tool or server:
+
+```sh
+dart pub add signet_license
+```
+
+The source is on GitHub at [signetzero/signet-dart](https://github.com/signetzero/signet-dart).
 
 ## Flutter apps
 
