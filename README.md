@@ -190,3 +190,8 @@ keys, then a live license through update, download, seats and revocation. GitHub
 runs them all (`.github/workflows/tests.yml`), and runs the same flow inside a Flutter app
 on an Android emulator with the license in `flutter_secure_storage`
 (`flutter-check/`, `.github/workflows/flutter-android.yml`).
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
